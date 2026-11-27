@@ -28,6 +28,7 @@ I've been building, rescuing and scaling WordPress websites for more than 15 yea
 
 ### Work with me
 
-- Upwork: [upwork.com/fl/aamirnazar](https://www.upwork.com/fl/aamirnazar)
+- Upwork: [upwork.com/freelancers/aamirnazar](https://www.upwork.com/freelancers/aamirnazar)
+- LinkedIn: [linkedin.com/in/aamirnazar](https://www.linkedin.com/in/aamirnazar/)
 
 > Much of my client work lives in private repositories, so the public projects here are only a small sample.
